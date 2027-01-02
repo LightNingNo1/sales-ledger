@@ -1,12 +1,12 @@
-/* sales-ledger-ipad offline service worker - version ee3600c4016f */
-const BUILD_VERSION = "ee3600c4016f";
+/* sales-ledger-ipad offline service worker - version 700bb07fe3da */
+const BUILD_VERSION = "700bb07fe3da";
 const CACHE_PREFIX = 'sales-ledger-ipad-';
 const CACHE_NAME = CACHE_PREFIX + BUILD_VERSION;
 const PRECACHE_URLS = [
   "./",
-  "./assets/excel-Di4NH-qv.js",
-  "./assets/index-CUbXvB2h.css",
-  "./assets/index-LwEO2A1p.js",
+  "./assets/excel-aD6A96NH.js",
+  "./assets/index-Ny9X-wt4.js",
+  "./assets/index-dq_-ilUx.css",
   "./icons/apple-touch-icon.png",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
